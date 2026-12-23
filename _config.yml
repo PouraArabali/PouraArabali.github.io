@@ -9,14 +9,14 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Poura Arabali, Ph.D. / Research and Engineering Portfolio"
+title                    : "Dr. Poura Arabali / Research and Engineering Portfolio"
 title_separator          : "-"
 name                     : &name "Your Name"
 description              : &description "Dr. Poura Arabali's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://PouraArabali.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "PouraArabali/PouraArabali.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -24,13 +24,13 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
-  pronouns         : # example: "she/her"  
+  name             : "Poura Arabali, Ph.D."
+  pronouns         : "he/him/his"  
   bio              : "Dr. Poura Arabali is an Engineer, Researcher, and project manager. Strutural/Materials/Geotechnical Engineer"
   location         : "USA"
-  employer         : "Red Brick University"
+  employer         : "Texas A&M University"
   uri              : # URL
-  email            : "NA" 
+  email            : # URL
 
   # Academic websites
   academia         : # URL
